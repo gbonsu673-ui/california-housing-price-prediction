@@ -49,8 +49,6 @@ which is derived from the 1990 California census and is available from the
 - The data is downloaded from
   `https://github.com/ageron/data/raw/main/housing.tgz`
 
-<img width="200" height="300" alt="California housing dataset preview" src="https://github.com/user-attachments/assets/de0dba6a-d8a5-4f07-b075-1cf86ecab1b5" />
-
 ## Requirements
 
 - Python 3.10 or newer
